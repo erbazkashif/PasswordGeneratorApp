@@ -1,0 +1,29 @@
+🔐 Take Control of Your Digital Security with Password Generator!
+In an era of increasing cyber threats, a weak password is a significant risk. Protect your online accounts—from social media to banking—with Password Generator, the ultimate tool for creating highly secure, random passwords in seconds.
+Designed with a focus on both security and user experience, our app combines powerful generation algorithms with a professional, sleek, and modern interface.
+Key Features:
+
+Ultimate Customization: Choose exactly what goes into your password. Toggle between Uppercase letters, Lowercase letters, Numbers, and Special Symbols (!@#$%^&*).
+
+Adjustable Length: Need a quick 8-character pin or a massive 32-character master key? Use the smooth slider to set your perfect length.
+
+One-Tap Copy: Don’t waste time. Once your password is generated, tap the copy button to instantly save it to your clipboard for use anywhere.
+
+Modern Sleek UI: Experience a premium dark-themed interface that is not only beautiful but also intuitive and easy to navigate.
+
+Privacy-Centric: Your security is our priority. Passwords are generated locally on your device and are never stored or transmitted over the internet.
+
+Lightweight & Efficient: Optimized to run smoothly on all Android devices without draining your battery or using unnecessary storage.
+Why Use Password Generator? Most people use predictable passwords like names or birthdays, which are easily cracked. Password Generator creates complex, randomized strings that are virtually impossible to guess, ensuring your digital life remains private and secure.
+Secure your accounts today with the most stylish and reliable password tool on the market!
+
+Adjustable password length from 4 to 32 characters.
+Custom complexity with uppercase, lowercase, numbers, and symbols.
+One-tap copy-to-clipboard functionality for instant use.
+Sleek and modern dark-themed professional user interface.
+Privacy-focused: all passwords generated locally and never stored.
+Instant password generation with a single click.
+Premium Material 3 design for a smooth user experience.
+Lightweight app size with fast and responsive performance.
+Firebase Remote Config for real-time ad unit management.
+Secure randomization to prevent hacking and guessing attempts.
